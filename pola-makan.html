@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pola Makan Sehat</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav><strong>Gizi Seimbang</strong><a href="index.html">Beranda</a></nav>
+<header>
+<h1>Pola Makan Sehat</h1>
+<p>Kebiasaan makan untuk kesehatan jangka panjang</p>
+</header>
+<section>
+<h2>Pengertian Pola Makan Sehat</h2>
+<p>
+Pola makan sehat adalah kebiasaan mengonsumsi makanan secara teratur,
+beragam, dan seimbang sesuai dengan kebutuhan tubuh. Pola makan yang baik
+tidak hanya memperhatikan jenis makanan, tetapi juga waktu makan dan porsi
+yang sesuai.
+</p>
+
+<h2>Karakteristik Pola Makan Sehat</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Teratur</h3>
+    <p>
+    Mengatur waktu makan utama dan selingan untuk menjaga kestabilan energi
+    dan metabolisme tubuh.
+    </p>
+  </div>
+  <div class="card">
+    <h3>Seimbang</h3>
+    <p>
+    Mengombinasikan karbohidrat, protein, lemak, vitamin, dan mineral
+    dalam jumlah yang proporsional.
+    </p>
+  </div>
+  <div class="card">
+    <h3>Membatasi Gula, Garam, Lemak</h3>
+    <p>
+    Konsumsi berlebihan dapat meningkatkan risiko penyakit tidak menular
+    seperti diabetes dan hipertensi.
+    </p>
+  </div>
+  <div class="card">
+    <h3>Cukup Air</h3>
+    <p>
+    Minum air putih yang cukup membantu menjaga fungsi organ tubuh
+    dan keseimbangan cairan.
+    </p>
+  </div>
+</div>
+
+</div>
+<div class="video-section">
+  <h2>Video Edukasi Pola Makan Sehat</h2>
+<p>
+Video ini membahas kebiasaan pola makan sehat, pengaturan waktu makan,
+serta pemilihan makanan yang tepat untuk menjaga kesehatan tubuh dan
+mencegah berbagai penyakit.
+</p>
+
+<div class="video-box" onclick="loadVideo(this)">
+  <img 
+    src="https://img.youtube.com/vi/7CLl3Iz6hGk/hqdefault.jpg"
+    alt="Video Pola Makan Sehat">
+  <div class="play-btn"></div>
+  <div class="video-id" hidden>7CLl3Iz6hGk</div>
+</div>
+
+</div>
+
+  </div>
+</div>
+
+</section>
+<footer>© 2025 Edukasi Gizi Seimbang</footer>
+<script>
+function loadVideo(box){
+  const id = box.querySelector('.video-id').innerText;
+  box.innerHTML = `
+    <iframe 
+      src="https://www.youtube.com/embed/${id}?autoplay=1"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  `;
+}
+</script>
+
+</body>
+</html>

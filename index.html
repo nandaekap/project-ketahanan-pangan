@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edukasi Gizi Seimbang Digital</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+<nav>
+<strong>Gizi Seimbang</strong>
+<div>
+<a href="index.html">Beranda</a>
+<a href="materi-gizi.html">Materi</a>
+</div>
+</nav>
+
+
+<header>
+<h1>Efektivitas Edukasi Gizi Seimbang Berbasis Digital</h1>
+<p>Meningkatkan Kesadaran Pangan Masyarakat melalui Media Digital</p>
+<a href="materi-gizi.html" class="btn">Pelajari Gizi Seimbang</a>
+</header>
+
+
+<section>
+<h2>Materi Edukasi</h2>
+<div class="grid">
+<div class="card"><h3>Gizi Seimbang</h3><p>Konsep pemenuhan zat gizi harian.</p><a href="materi-gizi.html" class="btn">Baca</a></div>
+<div class="card"><h3>Piring Makanku</h3><p>Panduan visual porsi makan.</p><a href="piring-makanku.html" class="btn">Baca</a></div>
+<div class="card"><h3>Pola Makan Sehat</h3><p>Kebiasaan makan sehat berkelanjutan.</p><a href="pola-makan.html" class="btn">Baca</a></div>
+<div class="card"><h3>Keamanan Pangan</h3><p>Makanan aman & higienis.</p><a href="keamanan-pangan.html" class="btn">Baca</a></div>
+</div>
+</section>
+
+
+<footer>© 2025 Edukasi Gizi Seimbang Digital</footer>
+<script>
+function loadVideo(box){
+  const id = box.querySelector('.video-id').innerText;
+  box.innerHTML = `
+    <iframe 
+      src="https://www.youtube.com/embed/${id}?autoplay=1"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  `;
+}
+</script>
+
+</body>
+</html>

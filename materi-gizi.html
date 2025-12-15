@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gizi Seimbang</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav>
+<strong>Gizi Seimbang</strong>
+<div>
+<a href="index.html">Beranda</a>
+</div>
+</nav>
+<header>
+<h1>Gizi Seimbang</h1>
+<p>Fondasi utama kesehatan dan kualitas hidup masyarakat</p>
+</header>
+<section>
+<p>Gizi seimbang merupakan susunan makanan sehari-hari yang mengandung zat gizi dalam jenis dan jumlah yang sesuai dengan kebutuhan tubuh. Konsep ini menekankan pentingnya variasi makanan, kebersihan, aktivitas fisik, dan pemantauan berat badan secara rutin.</p>
+<img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061">
+<div class="grid">
+<div class="card"><h3>Karbohidrat</h3><p>Sumber energi utama seperti nasi, roti, dan umbi-umbian.</p></div>
+<div class="card"><h3>Protein</h3><p>Membantu pertumbuhan dan perbaikan jaringan tubuh.</p></div>
+<div class="card"><h3>Lemak</h3><p>Sumber energi cadangan dan pelindung organ.</p></div>
+<div class="card"><h3>Vitamin & Mineral</h3><p>Mendukung fungsi metabolisme dan daya tahan tubuh.</p></div>
+<h2>Pengertian Gizi Seimbang</h2>
+<p>
+Gizi seimbang adalah susunan makanan sehari-hari yang mengandung zat gizi
+dalam jenis dan jumlah yang sesuai dengan kebutuhan tubuh, dengan memperhatikan
+prinsip variasi makanan, kebersihan, aktivitas fisik, serta pemantauan berat badan.
+Konsep ini bertujuan untuk menjaga kesehatan, meningkatkan daya tahan tubuh,
+dan mencegah berbagai penyakit akibat kekurangan maupun kelebihan gizi.
+</p>
+
+
+  </div>
+</div>
+
+</div>
+<div class="video-section">
+  <h2>Video Edukasi Gizi Seimbang</h2>
+<p>
+Video ini membahas prinsip gizi seimbang, pentingnya variasi makanan, serta
+peran zat gizi dalam menjaga kesehatan dan meningkatkan kualitas hidup.
+</p>
+
+<div class="video-box" onclick="loadVideo(this)">
+  <img 
+    src="https://img.youtube.com/vi/p4W-bvGvyfk/hqdefault.jpg"
+    alt="Video Materi Gizi">
+  <div class="play-btn"></div>
+  <div class="video-id" hidden>p4W-bvGvyfk</div>
+</div>
+
+  </div>
+
+</div>
+
+    </iframe>
+  </div>
+</div>
+
+</section>
+<footer>© 2025 Edukasi Gizi Seimbang</footer>
+<script>
+function loadVideo(box){
+  const id = box.querySelector('.video-id').innerText;
+  box.innerHTML = `
+    <iframe 
+      src="https://www.youtube.com/embed/${id}?autoplay=1"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  `;
+}
+</script>
+
+</body>
+</html>

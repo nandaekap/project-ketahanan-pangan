@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keamanan Pangan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+  <strong>Gizi Seimbang</strong>
+  <div>
+    <a href="index.html">Beranda</a>
+  </div>
+</nav>
+
+<header>
+  <h1>Keamanan Pangan</h1>
+  <p>Menjamin pangan aman, higienis, dan layak konsumsi</p>
+</header>
+
+<section>
+  <h2>Pengertian Keamanan Pangan</h2>
+<p>
+Keamanan pangan adalah kondisi dan upaya yang diperlukan untuk mencegah
+pangan dari kemungkinan cemaran biologis, kimia, dan fisik yang dapat
+membahayakan kesehatan manusia. Keamanan pangan menjadi bagian penting
+dalam sistem ketahanan pangan dan kesehatan masyarakat.
+</p>
+
+<h2>Prinsip Keamanan Pangan</h2>
+<div class="grid">
+  <div class="card">
+    <h3>Kebersihan</h3>
+    <p>
+    Menjaga kebersihan tangan, peralatan, dan tempat pengolahan makanan
+    untuk mencegah kontaminasi mikroorganisme.
+    </p>
+  </div>
+  <div class="card">
+    <h3>Pemisahan</h3>
+    <p>
+    Memisahkan bahan makanan mentah dan matang untuk menghindari
+    kontaminasi silang.
+    </p>
+  </div>
+  <div class="card">
+    <h3>Pemasakan</h3>
+    <p>
+    Memasak makanan hingga suhu yang cukup untuk membunuh bakteri
+    dan patogen berbahaya.
+    </p>
+  </div>
+  <div class="card">
+    <h3>Penyimpanan</h3>
+    <p>
+    Menyimpan makanan pada suhu dan kondisi yang sesuai agar tetap aman
+    dan layak dikonsumsi.
+    </p>
+  </div>
+</div>
+<img 
+  src="https://images.unsplash.com/photo-1606787366850-de6330128bfc?w=1200"
+  alt="Ketahanan dan keamanan pangan">
+
+<h2>Keamanan Pangan dan Ketahanan Pangan</h2>
+<p>
+Keamanan pangan berkaitan erat dengan ketahanan pangan, yaitu ketersediaan
+pangan yang cukup, aman, bermutu, dan bergizi bagi seluruh masyarakat.
+Edukasi keamanan pangan berbasis digital berperan penting dalam meningkatkan
+kesadaran masyarakat terhadap pentingnya konsumsi pangan yang aman dan sehat.
+</p>
+
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Kebersihan</h3>
+      <p>Mencuci tangan dan peralatan sebelum mengolah makanan.</p>
+    </div>
+    <div class="card">
+      <h3>Pengolahan</h3>
+      <p>Memasak makanan hingga matang untuk membunuh mikroorganisme.</p>
+    </div>
+    <div class="card">
+      <h3>Penyimpanan</h3>
+      <p>Menyimpan makanan pada suhu yang sesuai dan tertutup.</p>
+    </div>
+    <div class="card">
+      <h3>Bahan Aman</h3>
+      <p>Menghindari bahan berbahaya dan makanan kedaluwarsa.</p>
+    </div>
+  </div>
+
+  <a href="index.html" class="btn">← Kembali ke Beranda</a>
+  <div class="video-section">
+  <h2>Video Edukasi Keamanan Pangan</h2>
+<p>
+Video ini membahas pentingnya keamanan pangan, mulai dari pemilihan bahan
+makanan, proses pengolahan yang higienis, hingga penyimpanan makanan yang aman
+untuk mencegah penyakit bawaan pangan.
+</p>
+
+<div class="video-box" onclick="loadVideo(this)">
+  <img 
+    src="https://img.youtube.com/vi/QOEml1ILKM4/hqdefault.jpg" 
+    alt="Video Keamanan Pangan">
+  <div class="play-btn"></div>
+  <div class="video-id" hidden>QOEml1ILKM4</div>
+</div>
+
+    </iframe>
+  </div>
+</div>
+
+</section>
+
+<footer>
+  © 2025 Edukasi Gizi Seimbang Digital
+</footer>
+<script>
+function loadVideo(box){
+  const id = box.querySelector('.video-id').innerText;
+  box.innerHTML = `
+    <iframe 
+      src="https://www.youtube.com/embed/${id}?autoplay=1"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  `;
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Piring Makanku</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav><strong>Gizi Seimbang</strong><a href="index.html">Beranda</a></nav>
+<header>
+<h1>Piring Makanku</h1>
+<p>Panduan visual porsi makan seimbang harian</p>
+</header>
+<section>
+<h2>Apa Itu Piring Makanku?</h2>
+<p>
+Piring Makanku adalah panduan visual konsumsi makanan harian yang
+menggambarkan proporsi ideal antara makanan pokok, lauk-pauk, sayur, dan buah
+dalam satu piring. Pedoman ini bertujuan untuk membantu masyarakat memahami
+komposisi makanan sehat secara sederhana dan praktis.
+</p>
+
+<h2>Komposisi Piring Makanku</h2>
+<div class="grid">
+  <div class="card">
+    <h3>½ Piring Sayur & Buah</h3>
+    <p>
+    Sayur dan buah berfungsi sebagai sumber vitamin, mineral, dan serat
+    yang penting untuk sistem pencernaan dan daya tahan tubuh.
+    </p>
+  </div>
+  <div class="card">
+    <h3>¼ Makanan Pokok</h3>
+    <p>
+    Makanan pokok seperti nasi, jagung, atau umbi-umbian menjadi sumber
+    energi utama bagi tubuh.
+    </p>
+  </div>
+  <div class="card">
+    <h3>¼ Lauk Pauk</h3>
+    <p>
+    Lauk pauk berperan sebagai sumber protein yang mendukung pertumbuhan
+    dan perbaikan sel tubuh.
+    </p>
+  </div>
+</div>
+
+
+</div>
+<div class="video-section">
+  <h2>Video Edukasi Piring Makanku</h2>
+<p>
+Video ini menjelaskan konsep Piring Makanku sebagai panduan konsumsi makanan
+seimbang yang mencakup karbohidrat, protein, sayur, dan buah dalam satu piring.
+</p>
+
+<div class="video-box" onclick="loadVideo(this)">
+  <img 
+    src="https://img.youtube.com/vi/3e2SZB6zzaA/hqdefault.jpg"
+    alt="Video Piring Makanku">
+  <div class="play-btn"></div>
+  <div class="video-id" hidden>3e2SZB6zzaA</div>
+</div>
+
+</div>
+
+    </iframe>
+  </div>
+</div>
+
+</section>
+<footer>© 2025 Edukasi Gizi Seimbang</footer>
+<script>
+function loadVideo(box){
+  const id = box.querySelector('.video-id').innerText;
+  box.innerHTML = `
+    <iframe 
+      src="https://www.youtube.com/embed/${id}?autoplay=1"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  `;
+}
+</script>
+
+</body>
+</html>
